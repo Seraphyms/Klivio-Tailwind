@@ -4,37 +4,52 @@
     <meta charset="UTF-8">
     <meta name="description" content="Klivio est un orgnaisme de formation de développement personnel au catalogue complet et aux prix aventageux. Rejoignez-nous dès maintenant!" />   
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
     <title>Klivio</title>
-    <link rel="stylesheet" href="index.css">
+    
     <link rel="shortcut icon" href="Imgs/Favicon.png" type="image/x-png">
-    <script src="http://cdn.jsdelivr.net/npm/@tailwindcss/browser@4" ></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4" ></script>
+
+    <style type="text/tailwindcss">
+        @theme {
+        /* Polices */
+            --font-main: "Montserrat",sans-serif;
+
+        /* Couleurs personnalisées */
+            --color-dark-blue: #152237;
+            --color-green: #44DD8A;
+            --color-blue:#15B7E2;
+        }
+    </style>
+
 </head>
 <body>
     
-    <nav class="">
-        <div id="logoFenetre">
-            <img src="Imgs/logo.png" alt="Logo de Klivio">
-            <a href="">Les formations</a>
+    <nav class="bg-dark-blue font-main relative  grid w-screen grid-cols-[1fr_auto_1fr] text-white min-h-[52px] pb-[1.2vw] pt-[1.2vw] items-center">
+        <div id="logoFenetre" class="justify-self-start ml-[4.7vw] w-[22vw] flex flex-wrap items-center justify-between">
+            <img src="Imgs/logo.png" alt="Logo de Klivio" class="h-[clamp(30px,5vw,40px)] ml-[10px] cursor-pointer">
+            <a href="" class="text-[1.05em] font-medium">Les formations</a>
         </div>
         <search>
-            <form action="/search">
-                <input class="" aria-label="Rechercher une formation" type="search" id="search-input" placeholder="Rechercher" required>
-                <img src="Icons/Icon-search.png" alt="logo loupe">
+            <form class="relative  flex items-center self-center w-[28.5vw] text-white placeholder-white placeholder-opacity-100" action="/search">
+                <input class="w-full box-border pr-[5px] pl-[18px] h-[40px] border-solid rounded-[8px] border-2 border-white" aria-label="Rechercher une formation" type="search" id="search-input" placeholder="Rechercher" required>
+                <img src="Icons/Icon-search.png" alt="logo loupe" class="absolute right-[15px] top-[50%] translate-y-[-50%] h-[20px]">
             </form>
         </search>
-        <div id="buttons">
-            <button >Connexion</button>
-            <button id="gradient">Inscription</button>
+        <div class="justify-self-end flex flex-wrap items-end pr-[6vw] gap-[2vw]">
+            <button class=" bg-white text-dark-blue font-main font-[16px] font-medium border-none rounded-[8px] min-h-[45px] pl-[30px] pr-[30px] transition-transform ease duration-200">Connexion</button>
+            <button class="bg-gradient-to-r from-green to-blue bg-white text-dark-blue font-main font-[16px] font-medium border-none rounded-[8px] min-h-[45px] pl-[30px] pr-[30px] transition-transform ease duration-200">Inscription</button>
         </div>
 
-        <div id="burburgur">
+        <div id="burburgur" class="hidden">
             <input id="toggle" type="checkbox">
             <label for="toggle">
                 <img src="Icons/Hamburbur.png" alt="icon de menu défilant">
             </label>
         </div>
 
-        <div id="navburgur">
+        <div id="navburgur" class="hidden">
             <a href="">Formations</a>
             <a href="">Recherche</a>
             <a href="">Connexion</a>
@@ -44,7 +59,7 @@
     <header>
             <h1>KLIVIO, L'ALLIÉ DE VOTRE PROGRESSION</h1>
             <p class="">LES MEILLEURES FORMATIONS SUR LE DEVELOPPEMENT PERSONNEL</p>
-            <button >En savoir plus</button>
+            <button class="bg-white text-dark-blue font-main font-[16px] font-medium border-none rounded-[8px] min-h-[45px] pl-[30px] pr-[30px] transition-transform ease duration-200">En savoir plus</button>
     </header>
     
     <main>
@@ -112,10 +127,10 @@
                 </div>
             </article>
         </div>
-        <button class="">Voir plus de formations</button>
+        <button class="bg-dark-blue text-white font-main font-[16px] font-medium border-none rounded-[8px] min-h-[45px] pl-[30px] pr-[30px] transition-transform ease duration-200">Voir plus de formations</button>
     </section>
     
-    <section class=""><!--formations récentes-->
+    <section class="bg-dark-blue text-white"><!--formations récentes-->
         <h2>Les formations récentes</h2>
         <div class="" id="Recent">
             <article >
